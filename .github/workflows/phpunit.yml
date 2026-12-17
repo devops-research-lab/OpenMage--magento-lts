@@ -4,7 +4,7 @@ jobs:
     runs-on:
     - ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
       with:
         repository: OpenMage/Testfield
         path: ./
@@ -22,7 +22,7 @@ jobs:
     - name: Install dependencies
       run: composer install --prefer-dist --no-progress --ignore-platform-reqs
     - name: Checkout OpenMage repo
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7
       with:
         path: openmage
     - name: Install OpenMage dependencies
